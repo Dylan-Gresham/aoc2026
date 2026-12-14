@@ -1,3 +1,4 @@
+mod day_four;
 mod day_one;
 mod day_three;
 mod day_two;
@@ -13,4 +14,7 @@ fn main() {
     println!("{}", "-".repeat(60));
     println!("Day 3:\n");
     day_three::solve();
+    println!("{}", "-".repeat(60));
+    println!("Day 4:\n");
+    day_four::solve();
 }
